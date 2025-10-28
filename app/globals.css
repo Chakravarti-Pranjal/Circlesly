@@ -1,26 +1,260 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+.container {
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.poppins-thin {
+  font-family: "Poppins", serif;
+  font-weight: 100;
+  font-style: normal;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.poppins-extralight {
+  font-family: "Poppins", serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-black {
+  font-family: "Poppins", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.poppins-thin-italic {
+  font-family: "Poppins", serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.poppins-extralight-italic {
+  font-family: "Poppins", serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.poppins-light-italic {
+  font-family: "Poppins", serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.poppins-semibold-italic {
+  font-family: "Poppins", serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.poppins-extrabold-italic {
+  font-family: "Poppins", serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.poppins-black-italic {
+  font-family: "Poppins", serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.Montserrat {
+  font-family: "Montserrat", sans-serif;
+}
+
+.Roboto {
+  font-family: "Roboto", sans-serif;
+}
+
+.Avenir {
+  font-family: "Avenir", sans-serif;
+}
+
+.relative {
+  position: relative !important;
+}
+
+/* Swiper Navigation Buttons our students*/
+.swiper-button-next,
+.swiper-button-prev {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 50%;
+  min-width: 60px;
+  min-height: 60px;
+  transition: background-color 0.3s ease;
+  position: absolute;
+  z-index: 1000;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.swiper-button-next {
+  right: -35px !important;
+}
+
+.swiper-button-prev {
+  left: -35px !important;
+}
+
+@media (max-width: 768px) {
+  .swiper-button-next {
+    right: -15px !important;
+  }
+  .swiper-button-prev {
+    left: -15px !important;
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    min-width: 40px;
+    min-height: 40px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background-color: #4c40f7;
+  cursor: pointer;
+  color: white !important;
+}
+
+/* Custom Arrows */
+
+.swiper-button-next::after {
+  content: "" !important;
+  cursor: pointer;
+  display: none;
+  font-size: 30px !important;
+}
+
+.swiper-button-prev::after {
+  content: "" !important;
+  cursor: pointer;
+  display: none;
+  font-size: 30px !important;
+}
+
+/* Swiper Navigation Buttons  blogs slider*/
+.next-btn,
+.prev-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 50%;
+  min-width: 50px;
+  min-height: 50px;
+  transition: background-color 0.3s ease;
+  position: absolute;
+  z-index: 10;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.next-btn {
+  left: -15px !important;
+}
+
+.prev-btn {
+  right: -15px !important;
+}
+
+.next-btn:hover,
+.prev-btn:hover {
+  background-color: #4c40f7;
+  cursor: pointer;
+  color: white !important;
+}
+
+/* Custom Arrows */
+.prev-btn::after {
+  content: "" !important;
+  cursor: pointer;
+  display: none;
+  font-size: 24px !important;
+}
+
+.next-btn::after {
+  content: "" !important;
+  display: none;
+  font-size: 24px !important;
+}
+
+.no-spinner::-webkit-outer-spin-button,
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.no-spinner[type='number'] {
+  -moz-appearance: textfield; /* Firefox */
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
 }
